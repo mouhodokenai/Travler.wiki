@@ -1,1 +1,1 @@
-![image](https://github.com/mouhodokenai/Travler/assets/122727409/c66a66ce-6ab4-4f2c-8cfa-eac3d88401b6)
+![image](https://github.com/mouhodokenai/Travler/assets/122727409/f72e42d2-606d-4ed6-84c4-27513efa65fc)
